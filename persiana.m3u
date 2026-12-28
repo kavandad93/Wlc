@@ -1,0 +1,30 @@
+#EXTM3U
+# Playlist: Persiana Media Group
+# Sources are public stream URLs; availability may change.
+
+#EXTINF:-1 group-title="Persiana",Persiana Cinema
+https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Comedy
+https://comedyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Docs
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Family
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Iranian
+https://irhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Korea
+https://korhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Music
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana One / Series
+https://onehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Podcast
+https://podhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Plus
+https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Sonnati
+https://sonhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Sports
+https://stream.live12.ir/hls2/persiana.m3u8
+#EXTINF:-1 group-title="Persiana",Persiana Turkiye
+https://turkhls.persiana.live/hls/stream.m3u8
